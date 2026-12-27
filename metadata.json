@@ -1,0 +1,6 @@
+{
+  "name": "Samir's LUDO",
+  "description": "A realistic wooden tabletop Ludo board game in English with Pass & Play, smart computer opponents, 3D-styled dice, and smooth animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

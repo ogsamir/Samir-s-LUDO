@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Samir\'s LUDO</string>
+    <string name="cd_home_hero">Realistic wooden Ludo board with glossy pawns and ivory dice</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_restart">Restart game</string>
+    <string name="cd_sound_on">Sound on</string>
+    <string name="cd_sound_off">Sound off</string>
+    <string name="cd_haptics_on">Vibration on</string>
+    <string name="cd_haptics_off">Vibration off</string>
+    <string name="cd_rules">Game rules</string>
+    <string name="cd_dice">Dice showing %1$d</string>
+    <string name="cd_player_token">%1$s token</string>
+</resources>
